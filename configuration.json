@@ -1,0 +1,47 @@
+{
+  "name": "VuongChu Ad-Block Merged Filter",
+  "description": "Merged and deduplicated DNS blocklist for AdGuard Home",
+  "homepage": "https://github.com/vuongchu09/Ad-Block-HostlistCompiler",
+  "sources": [
+    {
+      "name": "AdGuard DNS filter",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "AdAway Default Blocklist",
+      "source": "https://adaway.org/hosts.txt",
+      "type": "hosts"
+    },
+    {
+      "name": "ABPVN Hosts",
+      "source": "https://abpvn.com/android/abpvn.txt",
+      "type": "hosts"
+    },
+    {
+      "name": "hostsVN",
+      "source": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "hostsVN Threat",
+      "source": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/extensions/threat/filter.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "AdGuard Mobile Ads filter ad servers",
+      "source": "https://adguardteam.github.io/AdguardFilters/MobileFilter/sections/adservers.txt",
+      "type": "adblock"
+    }
+  ],
+  "transformations": [
+    "RemoveComments",
+    "RemoveModifiers",
+    "Compress",
+    "Validate",
+    "Deduplicate",
+    "TrimLines",
+    "InsertFinalNewLine"
+  ],
+  "exclusions": []
+}
