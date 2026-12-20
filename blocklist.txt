@@ -1,8 +1,8 @@
 !
-! Title: Ad Block HostlistCompiler
+! Title: CleanDNS-VN
 ! Description: Merged and deduplicated DNS blocklist for AdGuard Home
-! Homepage: https://github.com/vuongchu09/Ad-Block-HostlistCompiler
-! Last modified: 2026-12-20T04:31:31.440Z
+! Homepage: https://github.com/vuongchu09/CleanDNS-VN
+! Last modified: 2026-12-20T04:35:40.931Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.1
 !
