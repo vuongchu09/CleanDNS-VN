@@ -1,5 +1,5 @@
 {
-  "name": "VuongChu Ad-Block Merged Filter",
+  "name": "Ad Block HostlistCompiler",
   "description": "Merged and deduplicated DNS blocklist for AdGuard Home",
   "homepage": "https://github.com/vuongchu09/Ad-Block-HostlistCompiler",
   "sources": [
