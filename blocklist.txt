@@ -1,8 +1,8 @@
 !
-! Title: VuongChu Ad-Block Merged Filter
+! Title: Ad Block HostlistCompiler
 ! Description: Merged and deduplicated DNS blocklist for AdGuard Home
 ! Homepage: https://github.com/vuongchu09/Ad-Block-HostlistCompiler
-! Last modified: 2026-12-20T04:20:48.841Z
+! Last modified: 2026-12-20T04:31:31.440Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.1
 !
