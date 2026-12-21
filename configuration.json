@@ -1,6 +1,6 @@
 {
   "name": "CleanDNS-VN",
-  "description": "Merged and deduplicated DNS blocklist for AdGuard Home",
+  "description": "Vietnam-focused aggregated DNS blocklist for AdGuard Home, combining ad, tracking, mobile advertising, and threat-domain sources.",
   "homepage": "https://github.com/vuongchu09/CleanDNS-VN",
   "sources": [
     {
